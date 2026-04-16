@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nirja Sukhadiya — Frontend Developer</title>
+   <link rel="stylesheet" href="style.css">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            rose: '#B76E79',
+            'rose-light': '#D4A0A8',
+            'rose-pale': '#F2DDE1',
+            ivory: '#FAF7F5',
+            warm: '#EDE8E3',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+
+
+<body>
+
+  <!-- ═══════════════════════════════ NAV ══════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">Nirja.</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#education" class="mobile-link">Education</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ═══════════════════════════════ HERO ══════════════════════════════ -->
+  <section id="hero">
+    
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="hero-line"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag" id="hero-tag">Frontend Developer</div>
+
+      <h1 class="hero-name" id="hero-name">
+        <span class="line-1">Hello, I'm</span><br/>
+        <em class="line-2">Nirja</em>
+        <span class="line-3"> Sukhadiya</span>
+      </h1>
+
+      <p class="hero-role" id="hero-role">Final Year Computer Engineering Student</p>
+
+      <p class="hero-desc" id="hero-desc">
+        I craft responsive, visually engaging web experiences with a focus on 
+        clean UI/UX and smooth animations. Every pixel is intentional.
+      </p>
+
+      <div class="hero-ctas" id="hero-ctas">
+        <a href="#projects" class="btn-primary">
+          View My Work
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ═════════════════════════════ -->
+  <section id="about">
+    <div class="section-label reveal">About Me</div>
+    <h2 class="section-title reveal">Crafting digital <em>experiences</em><br/>with intention</h2>
+
+    <div class="about-grid">
+     
+      <div>
+        <p class="about-text reveal">
+          I'm a <strong>final-semester Computer Engineering student</strong> with a 
+          passion for building interfaces that are as beautiful as they are functional. 
+          I specialise in translating design concepts into polished, responsive web 
+          experiences — paying close attention to every animation, interaction, and 
+          micro-detail.
+        </p>
+        <p class="about-text reveal" style="margin-top:1.2rem;">
+          My approach blends <strong>aesthetic sensibility with technical precision</strong>. 
+          Whether it's a luxury e-commerce front-end or a minimal portfolio, I bring 
+          clean code and thoughtful design to everything I create.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat-card reveal">
+            <div class="text-2xl text-[var(--rose)]">9.81</div>
+            <div class="stat-label">CGPA / 10</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="text-2xl text-[var(--rose)]">2+</div>
+            <div class="stat-label">Projects Shipped</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="text-2xl text-[var(--rose)]">10+</div>
+            <div class="stat-label">Skills Mastered</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="text-2xl text-[var(--rose)]">1</div>
+            <div class="stat-label">Award Received</div>
+          </div>
+        </div>
+      </div>
+
+  
+      <div>
+        <div class="section-label reveal" style="margin-bottom:1.2rem;">My Toolkit</div>
+        <div class="skills-grid">
+       
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>HTML5</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>CSS3</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>JavaScript</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>Tailwind CSS</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>Bootstrap</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>jQuery</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>GSAP</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>Responsive Design</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>UI/UX Design</span></div>
+          <div class="skill-tag reveal"><div class="skill-dot"></div><span>Communication</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROJECTS ══════════════════════════ -->
+  <section id="projects">
+    <div class="section-label reveal">Selected Work</div>
+    <h2 class="section-title reveal">Projects that <em>speak</em><br/>for themselves</h2>
+
+    <div class="projects-grid">
+      <!-- Project 1: La Tavola d'Oro -->
+      <div class="project-card">
+        <div class="project-img">
+          <div class="project-img-inner">
+            
+            <img src="./image/hero-bg burger website.jpg" alt="La Tavola d'Oro" style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-label">Restaurant Website</div>
+          <h3 class="project-title">La Tavola d'Oro</h3>
+          <p class="project-desc">
+            A modern, user-friendly restaurant website with a fully responsive design. 
+            Built with a focus on smooth navigation, clean layout, and an appetising 
+            visual identity that draws visitors in.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">Bootstrap</span>
+          </div>
+          <a href="https://la-tavola-d-oro-website-by-nirja.vercel.app/" target="_blank" class="project-link">
+            Live Preview
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: Petals & Prestige -->
+      <div class="project-card">
+        <div class="project-img">
+          <div class="project-img-inner">
+           
+            <img src="./image/img main petals and prestige.png" alt="Petals & Prestige" style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-label">E-Commerce UI</div>
+          <h3 class="project-title">Petals &amp; Prestige</h3>
+          <p class="project-desc">
+            A luxury floral e-commerce interface with a premium visual identity. 
+            Features an elegant hero section, product showcase, image carousel, 
+            newsletter section, and a refined footer — all optimised for a 
+            high-end brand feel.
+          </p>
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">Tailwind CSS</span>
+          </div>
+          <a href="http://petals-prestige.vercel.app/" target="_blank" class="project-link">
+            Live Preview
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SKILLS ════════════════════════════ -->
+  <section id="skills">
+    <div class="section-label reveal">Expertise</div>
+    <h2 class="section-title reveal">The craft behind<br/>the <em>craft</em></h2>
+
+    <div class="skills-categories">
+      <!-- Frontend -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-label">Frontend Development</div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>HTML5 / CSS3</span><span>95%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>JavaScript</span><span>80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>jQuery</span><span>75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+      </div>
+
+      <!-- Frameworks -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-label">CSS Frameworks</div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Tailwind CSS</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Bootstrap</span><span>85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Responsive Design</span><span>92%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+        </div>
+      </div>
+
+      <!-- Design & Animation -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-label">Design & Animation</div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>UI/UX Design</span><span>82%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>GSAP Animations</span><span>72%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-header"><span>Communication</span><span>90%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════════════════════ EDUCATION & ACHIEVEMENTS ═══════════════ -->
+  <section id="education">
+    <div class="section-label reveal">Background</div>
+    <h2 class="section-title reveal">Education &amp; <em>Milestones</em></h2>
+
+    <div class="edu-ach-grid">
+    
+      <div>
+        <div class="section-label reveal" style="margin-bottom:2rem;">Academic Journey</div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2021 — Present</div>
+            <div class="timeline-title">Bachelor of Computer Engineering</div>
+            <div class="timeline-sub">
+              Noble University, Gujarat, India<br/>
+              <strong style="color:var(--rose);">CGPA: 9.81 / 10</strong>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Focus Areas</div>
+            <div class="timeline-title">Web Development</div>
+            <div class="timeline-sub">
+              Specialising in frontend development, UI/UX design, and modern 
+              CSS frameworks throughout the degree programme.
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <div class="timeline-title">Final Semester</div>
+            <div class="timeline-sub">
+              Actively building projects and seeking opportunities to apply 
+              frontend skills in a professional environment.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Achievements -->
+      <div>
+        <div class="section-label reveal" style="margin-bottom:2rem;">Achievements</div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ach-title">Devang Mehta IT Awards</div>
+            <div class="ach-sub">Recognised as a top-ranked student at the prestigious Devang Mehta IT Awards, 
+            celebrating excellence in technology and innovation.</div>
+          </div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ach-title">Academic Excellence</div>
+            <div class="ach-sub">Consistently maintained a CGPA of 9.81/10 throughout the Computer Engineering programme, 
+            demonstrating dedication and depth of understanding.</div>
+          </div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <div>
+            <div class="ach-title">Live Projects Deployed</div>
+            <div class="ach-sub">Two fully deployed, production-ready websites live on Vercel — 
+            showcasing real-world frontend development skills.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════ -->
+  <section id="contact">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="section-title reveal">Let's create something<br/><em>beautiful</em> together</h2>
+
+    <div class="contact-grid">
+      
+      <div>
+        <p style="font-size:0.95rem; color:var(--muted); line-height:1.9; font-weight:300; margin-bottom:2.5rem;" class="reveal">
+          I'm currently open to internship opportunities and freelance projects. 
+          Whether you have a role to fill, a project in mind, or just want to connect — 
+          I'd love to hear from you.
+        </p>
+
+        <div class="contact-item reveal">
+          <div class="contact-item-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value">
+              <a href="mailto:nirjasukhadiya@gmail.com">nirjasukhadiya@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal">
+          <div class="contact-item-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+            </svg>
+          </div>
+          <div>
+            <div class="contact-item-label">LinkedIn</div>
+            <div class="contact-item-value">
+              <a href="https://www.linkedin.com/in/nirjasukhadiya" target="_blank">linkedin.com/in/nirjasukhadiya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item reveal">
+          <div class="contact-item-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-value">Gujarat, India</div>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="What's this about?" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+        </div>
+        <button class="btn-primary" id="sendBtn" style="width:fit-content;" onclick="handleFormSubmit()">
+          Send Message
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+        <p id="formMsg" style="display:none; font-size:0.82rem; color:var(--rose); margin-top:0.8rem; letter-spacing:0.05em;"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════════ -->
+  <footer>
+    <div class="footer-logo">Nirja Sukhadiya</div>
+    <div class="footer-copy">© 2025 · Designed &amp; Built with care</div>
+    <div class="footer-links">
+      <a href="mailto:nirjasukhadiya@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/nirjasukhadiya" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+
+</body>
+</html>
